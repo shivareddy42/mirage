@@ -1,0 +1,170 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 520" width="820" height="520">
+  <style>
+    @keyframes blink { 0%,49%{opacity:1} 50%,100%{opacity:0} }
+    @keyframes typeCmd { 0%{width:0} 100%{width:580px} }
+    @keyframes fadeIn1 { 0%,14%{opacity:0} 15%{opacity:1} }
+    @keyframes fadeIn2 { 0%,24%{opacity:0} 25%{opacity:1} }
+    @keyframes fadeIn3 { 0%,38%{opacity:0} 39%{opacity:1} }
+    @keyframes fadeIn4 { 0%,52%{opacity:0} 53%{opacity:1} }
+    @keyframes fadeIn5 { 0%,66%{opacity:0} 67%{opacity:1} }
+    @keyframes fadeIn6 { 0%,80%{opacity:0} 81%{opacity:1} }
+    @keyframes fadeIn7 { 0%,90%{opacity:0} 91%{opacity:1} }
+    @keyframes bar1 { 0%,14%{width:0} 24%{width:196px} }
+    @keyframes bar2 { 0%,24%{width:0} 52%{width:196px} }
+    @keyframes bar3 { 0%,52%{width:0} 66%{width:196px} }
+    @keyframes bar4 { 0%,66%{width:0} 80%{width:196px} }
+    @keyframes pulse { 0%{opacity:0.6} 50%{opacity:1} 100%{opacity:0.6} }
+    .term-bg { fill: #1a1b26; }
+    .term-title { fill: #1a1b26; font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif; font-size: 13px; font-weight: 600; }
+    .term-text { fill: #a9b1d6; font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', 'Cascadia Code', Menlo, monospace; font-size: 13.5px; }
+    .term-green { fill: #9ece6a; }
+    .term-blue { fill: #7aa2f7; }
+    .term-purple { fill: #bb9af7; }
+    .term-yellow { fill: #e0af68; }
+    .term-orange { fill: #ff9e64; }
+    .term-cyan { fill: #7dcfff; }
+    .term-dim { fill: #565f89; }
+    .term-white { fill: #c0caf5; }
+    .term-red { fill: #f7768e; }
+    .bar-bg { fill: #24283b; rx: 3; }
+    .bar-fill-purple { fill: url(#barGrad); rx: 3; }
+    .check { fill: #9ece6a; font-size: 14px; }
+    .spinner { fill: #bb9af7; font-size: 14px; }
+  </style>
+  <defs>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#667eea"/>
+      <stop offset="100%" style="stop-color:#764ba2"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#3b3f54"/>
+      <stop offset="100%" style="stop-color:#3b3f54"/>
+    </linearGradient>
+    <clipPath id="cmdClip"><rect x="170" y="50" width="580" height="22"/></clipPath>
+    <clipPath id="bar1Clip"><rect x="196" y="164" width="196" height="12"/></clipPath>
+    <clipPath id="bar2Clip"><rect x="196" y="224" width="196" height="12"/></clipPath>
+    <clipPath id="bar3Clip"><rect x="196" y="284" width="196" height="12"/></clipPath>
+    <clipPath id="bar4Clip"><rect x="196" y="344" width="196" height="12"/></clipPath>
+  </defs>
+
+  <!-- Window chrome -->
+  <rect class="term-bg" width="820" height="520" rx="10"/>
+  <rect fill="url(#titleGrad)" width="820" height="38" rx="10"/>
+  <rect fill="url(#titleGrad)" y="28" width="820" height="10"/>
+  <!-- Traffic lights -->
+  <circle cx="20" cy="19" r="6.5" fill="#ff5f57"/>
+  <circle cx="40" cy="19" r="6.5" fill="#febc2e"/>
+  <circle cx="60" cy="19" r="6.5" fill="#28c840"/>
+  <text x="410" y="24" text-anchor="middle" class="term-title" fill="#9aa5ce">mirage — zsh — 120×30</text>
+
+  <!-- Line 1: Command prompt -->
+  <text x="22" y="68" class="term-text">
+    <tspan class="term-green">❯</tspan>
+    <tspan class="term-blue" dx="8">mirage</tspan>
+    <tspan class="term-white" dx="2">"A samurai walks through a cherry blossom forest at sunset"</tspan>
+  </text>
+
+  <!-- Line 2: Banner - appears after command -->
+  <g style="animation: fadeIn1 12s infinite">
+    <text x="22" y="100" class="term-text term-dim">
+      <tspan class="term-purple">▓▓▓</tspan>
+      <tspan class="term-white" dx="4">Mirage v0.1.0</tspan>
+      <tspan class="term-dim" dx="6">│</tspan>
+      <tspan class="term-cyan" dx="6">CUDA: A100 80GB</tspan>
+      <tspan class="term-dim" dx="6">│</tspan>
+      <tspan class="term-yellow" dx="6">FP16 + torch.compile</tspan>
+    </text>
+  </g>
+
+  <!-- Stage 1: Planning -->
+  <g style="animation: fadeIn1 12s infinite">
+    <text x="22" y="136" class="term-text">
+      <tspan class="term-purple">⟐</tspan>
+      <tspan class="term-white" dx="6" font-weight="600">Scene Planning</tspan>
+    </text>
+    <text x="40" y="158" class="term-text term-dim" font-size="12.5">
+      LLM decomposed → 4 shots, 10.0s total
+    </text>
+    <rect x="196" y="164" width="196" height="12" class="bar-bg"/>
+    <rect x="196" y="164" height="12" class="bar-fill-purple" style="animation: bar1 12s infinite"/>
+    <text x="400" y="174" class="term-text term-green" font-size="12">✓ 4.8s</text>
+  </g>
+
+  <!-- Stage 2: Keyframe Generation -->
+  <g style="animation: fadeIn2 12s infinite">
+    <text x="22" y="200" class="term-text">
+      <tspan class="term-purple">⟐</tspan>
+      <tspan class="term-white" dx="6" font-weight="600">Keyframe Generation</tspan>
+      <tspan class="term-dim" dx="4" font-size="12">SD 2.1 • batch=4 • 30 steps</tspan>
+    </text>
+    <text x="40" y="218" class="term-text term-dim" font-size="12.5">
+      12 keyframes across 4 shots (3.5s avg per keyframe)
+    </text>
+    <rect x="196" y="224" width="196" height="12" class="bar-bg"/>
+    <rect x="196" y="224" height="12" class="bar-fill-purple" style="animation: bar2 12s infinite"/>
+    <text x="400" y="234" class="term-text term-green" font-size="12" style="animation: fadeIn4 12s infinite">✓ 28.2s</text>
+  </g>
+
+  <!-- Stage 3: Frame Interpolation -->
+  <g style="animation: fadeIn4 12s infinite">
+    <text x="22" y="260" class="term-text">
+      <tspan class="term-purple">⟐</tspan>
+      <tspan class="term-white" dx="6" font-weight="600">Frame Interpolation</tspan>
+      <tspan class="term-dim" dx="4" font-size="12">RIFE v4.6 • 3 recursive passes</tspan>
+    </text>
+    <text x="40" y="278" class="term-text term-dim" font-size="12.5">
+      12 keyframes → 240 frames @ 24fps (8x density)
+    </text>
+    <rect x="196" y="284" width="196" height="12" class="bar-bg"/>
+    <rect x="196" y="284" height="12" class="bar-fill-purple" style="animation: bar3 12s infinite"/>
+    <text x="400" y="294" class="term-text term-green" font-size="12" style="animation: fadeIn5 12s infinite">✓ 11.6s</text>
+  </g>
+
+  <!-- Stage 4: Video Assembly -->
+  <g style="animation: fadeIn5 12s infinite">
+    <text x="22" y="320" class="term-text">
+      <tspan class="term-purple">⟐</tspan>
+      <tspan class="term-white" dx="6" font-weight="600">Video Assembly</tspan>
+      <tspan class="term-dim" dx="4" font-size="12">H.264 CRF 18 • dissolve + fade transitions</tspan>
+    </text>
+    <text x="40" y="338" class="term-text term-dim" font-size="12.5">
+      240 frames → 512×512 MP4 + audio mix
+    </text>
+    <rect x="196" y="344" width="196" height="12" class="bar-bg"/>
+    <rect x="196" y="344" height="12" class="bar-fill-purple" style="animation: bar4 12s infinite"/>
+    <text x="400" y="354" class="term-text term-green" font-size="12" style="animation: fadeIn6 12s infinite">✓ 6.8s</text>
+  </g>
+
+  <!-- Summary line -->
+  <g style="animation: fadeIn6 12s infinite">
+    <line x1="22" y1="374" x2="798" y2="374" stroke="#24283b" stroke-width="1"/>
+  </g>
+
+  <g style="animation: fadeIn7 12s infinite">
+    <text x="22" y="400" class="term-text">
+      <tspan class="term-green" font-size="15">✓</tspan>
+      <tspan class="term-white" dx="6" font-weight="600">Complete</tspan>
+      <tspan class="term-dim" dx="8">47.2s total</tspan>
+      <tspan class="term-dim" dx="4">│</tspan>
+      <tspan class="term-yellow" dx="4">7.2x speedup vs naive</tspan>
+    </text>
+    <text x="22" y="424" class="term-text">
+      <tspan class="term-dim">  Video saved:</tspan>
+      <tspan class="term-cyan" dx="4">output/videos/a3f8c921e04b.mp4</tspan>
+      <tspan class="term-dim" dx="4">(2.4 MB)</tspan>
+    </text>
+
+    <!-- Shot breakdown -->
+    <text x="22" y="454" class="term-text term-dim" font-size="12">
+      Shot 1: wide establishing • 3.0s • cut        Shot 3: close-up face • 2.0s • cut
+    </text>
+    <text x="22" y="472" class="term-text term-dim" font-size="12">
+      Shot 2: medium tracking  • 3.0s • dissolve    Shot 4: wide pull-back • 2.0s • fade
+    </text>
+
+    <!-- GPU stats -->
+    <text x="22" y="500" class="term-text term-dim" font-size="11.5">
+      GPU: 6.2 GB peak VRAM │ FP16 │ xformers │ torch.compile(reduce-overhead) │ 2 CUDA streams
+    </text>
+  </g>
+</svg>

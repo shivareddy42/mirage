@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460">
+  <style>
+    .box { rx: 10; stroke-width: 2; }
+    .box-purple { fill: #1e1b4b; stroke: #7c3aed; }
+    .box-blue { fill: #172554; stroke: #3b82f6; }
+    .box-cyan { fill: #083344; stroke: #06b6d4; }
+    .box-green { fill: #052e16; stroke: #22c55e; }
+    .box-orange { fill: #431407; stroke: #f97316; }
+    .box-slate { fill: #1e293b; stroke: #475569; }
+    .label { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', Menlo, monospace; fill: white; font-size: 13px; font-weight: 700; }
+    .sublabel { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; fill: #94a3b8; font-size: 10.5px; }
+    .tech { font-family: 'JetBrains Mono', 'SF Mono', Menlo, monospace; fill: #64748b; font-size: 9.5px; }
+    .arrow { fill: none; stroke: #475569; stroke-width: 2; marker-end: url(#arrowhead); }
+    .arrow-data { fill: none; stroke: #7c3aed; stroke-width: 2; stroke-dasharray: 6,4; marker-end: url(#arrowPurple); }
+    .title { font-family: -apple-system, BlinkMacSystemFont, sans-serif; fill: #e2e8f0; font-size: 18px; font-weight: 700; letter-spacing: 0.5px; }
+    .badge { rx: 4; }
+    .badge-text { font-family: 'JetBrains Mono', Menlo, monospace; font-size: 9px; font-weight: 600; }
+  </style>
+  <defs>
+    <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#475569"/>
+    </marker>
+    <marker id="arrowPurple" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+      <polygon points="0 0, 10 3.5, 0 7" fill="#7c3aed"/>
+    </marker>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="100%" style="stop-color:#0c0a1d"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="900" height="460" rx="12" fill="url(#bgGrad)"/>
+
+  <!-- Title -->
+  <text x="450" y="35" text-anchor="middle" class="title">Pipeline Architecture</text>
+
+  <!-- INPUT: Prompt -->
+  <rect x="30" y="60" width="160" height="70" class="box box-slate"/>
+  <text x="110" y="88" text-anchor="middle" class="label">📝 Text Prompt</text>
+  <text x="110" y="108" text-anchor="middle" class="sublabel">"A samurai walks</text>
+  <text x="110" y="120" text-anchor="middle" class="sublabel">through a forest..."</text>
+
+  <!-- Arrow: Prompt → Planner -->
+  <path d="M 190 95 L 245 95" class="arrow"/>
+
+  <!-- Stage 1: Scene Planner -->
+  <rect x="250" y="55" width="180" height="80" class="box box-purple"/>
+  <text x="340" y="82" text-anchor="middle" class="label">🎬 Scene Planner</text>
+  <text x="340" y="100" text-anchor="middle" class="sublabel">LLM decomposition</text>
+  <text x="340" y="115" text-anchor="middle" class="sublabel">→ ShotPlan JSON</text>
+  <!-- Tech badge -->
+  <rect x="268" y="122" width="50" height="14" class="badge" fill="#2d1b69"/>
+  <text x="293" y="132" text-anchor="middle" class="badge-text" fill="#a78bfa">GPT-4</text>
+  <rect x="324" y="122" width="58" height="14" class="badge" fill="#2d1b69"/>
+  <text x="353" y="132" text-anchor="middle" class="badge-text" fill="#a78bfa">Pydantic</text>
+
+  <!-- Arrow: Planner → Generator -->
+  <path d="M 430 95 L 485 95" class="arrow"/>
+
+  <!-- Stage 2: Keyframe Generator -->
+  <rect x="490" y="55" width="180" height="80" class="box box-blue"/>
+  <text x="580" y="82" text-anchor="middle" class="label">🎨 Keyframe Gen</text>
+  <text x="580" y="100" text-anchor="middle" class="sublabel">Batched SD inference</text>
+  <text x="580" y="115" text-anchor="middle" class="sublabel">CUDA streams + FP16</text>
+  <rect x="500" y="122" width="34" height="14" class="badge" fill="#1e3a5f"/>
+  <text x="517" y="132" text-anchor="middle" class="badge-text" fill="#60a5fa">SD2.1</text>
+  <rect x="540" y="122" width="55" height="14" class="badge" fill="#1e3a5f"/>
+  <text x="567" y="132" text-anchor="middle" class="badge-text" fill="#60a5fa">xformers</text>
+  <rect x="601" y="122" width="58" height="14" class="badge" fill="#1e3a5f"/>
+  <text x="630" y="132" text-anchor="middle" class="badge-text" fill="#60a5fa">compile</text>
+
+  <!-- Arrow: Generator → Interpolator -->
+  <path d="M 670 95 L 725 95" class="arrow"/>
+
+  <!-- Stage 3: Frame Interpolator -->
+  <rect x="730" y="55" width="145" height="80" class="box box-cyan"/>
+  <text x="802" y="82" text-anchor="middle" class="label">🔄 Interpolator</text>
+  <text x="802" y="100" text-anchor="middle" class="sublabel">RIFE v4.6</text>
+  <text x="802" y="115" text-anchor="middle" class="sublabel">Recursive 8x</text>
+  <rect x="755" y="122" width="42" height="14" class="badge" fill="#0c4a5e"/>
+  <text x="776" y="132" text-anchor="middle" class="badge-text" fill="#22d3ee">RIFE</text>
+  <rect x="803" y="122" width="55" height="14" class="badge" fill="#0c4a5e"/>
+  <text x="830" y="132" text-anchor="middle" class="badge-text" fill="#22d3ee">24fps</text>
+
+  <!-- Arrow: Interpolator → down to Assembler -->
+  <path d="M 802 135 L 802 185" class="arrow"/>
+
+  <!-- Stage 4: Video Assembler -->
+  <rect x="630" y="190" width="245" height="80" class="box box-green"/>
+  <text x="752" y="217" text-anchor="middle" class="label">📦 Video Assembler</text>
+  <text x="752" y="235" text-anchor="middle" class="sublabel">H.264 + transitions + audio</text>
+  <text x="752" y="250" text-anchor="middle" class="sublabel">FFmpeg encoding</text>
+  <rect x="660" y="257" width="55" height="14" class="badge" fill="#052e16"/>
+  <text x="687" y="267" text-anchor="middle" class="badge-text" fill="#4ade80">FFmpeg</text>
+  <rect x="721" y="257" width="58" height="14" class="badge" fill="#052e16"/>
+  <text x="750" y="267" text-anchor="middle" class="badge-text" fill="#4ade80">dissolve</text>
+  <rect x="785" y="257" width="42" height="14" class="badge" fill="#052e16"/>
+  <text x="806" y="267" text-anchor="middle" class="badge-text" fill="#4ade80">fade</text>
+
+  <!-- Arrow: Assembler → Output -->
+  <path d="M 752 270 L 752 310" class="arrow"/>
+
+  <!-- OUTPUT: Video -->
+  <rect x="670" y="315" width="160" height="60" class="box box-slate"/>
+  <text x="750" y="342" text-anchor="middle" class="label">🎥 MP4 Output</text>
+  <text x="750" y="360" text-anchor="middle" class="sublabel">512×512 • 24fps • 10s</text>
+
+  <!-- ========== LEFT SIDE: Supporting Services ========== -->
+
+  <!-- Gradio UI -->
+  <rect x="30" y="190" width="200" height="70" class="box box-orange"/>
+  <text x="130" y="218" text-anchor="middle" class="label">🖥️ Gradio UI</text>
+  <text x="130" y="236" text-anchor="middle" class="sublabel">Prompt → Progress → Player</text>
+  <rect x="52" y="244" width="52" height="14" class="badge" fill="#431407"/>
+  <text x="78" y="254" text-anchor="middle" class="badge-text" fill="#fb923c">Gradio 4</text>
+  <rect x="110" y="244" width="70" height="14" class="badge" fill="#431407"/>
+  <text x="145" y="254" text-anchor="middle" class="badge-text" fill="#fb923c">WebSocket</text>
+
+  <!-- Redis Queue -->
+  <rect x="30" y="290" width="200" height="70" class="box box-slate"/>
+  <text x="130" y="318" text-anchor="middle" class="label">📮 Redis Queue</text>
+  <text x="130" y="336" text-anchor="middle" class="sublabel">Async job processing</text>
+  <rect x="62" y="344" width="50" height="14" class="badge" fill="#1e293b"/>
+  <text x="87" y="354" text-anchor="middle" class="badge-text" fill="#94a3b8">Redis</text>
+  <rect x="118" y="344" width="30" height="14" class="badge" fill="#1e293b"/>
+  <text x="133" y="354" text-anchor="middle" class="badge-text" fill="#94a3b8">RQ</text>
+
+  <!-- Arrow: UI → Redis -->
+  <path d="M 130 260 L 130 290" class="arrow"/>
+
+  <!-- Dashed arrows: Redis → Pipeline stages -->
+  <path d="M 230 225 L 340 145" class="arrow-data"/>
+  <path d="M 230 315 L 610 230" class="arrow-data"/>
+
+  <!-- Optimization badges at bottom -->
+  <rect x="30" y="400" width="840" height="45" rx="8" fill="#0f172a" stroke="#1e293b" stroke-width="1"/>
+  <text x="50" y="420" class="sublabel" fill="#64748b">Optimizations:</text>
+  
+  <rect x="160" y="408" width="100" height="22" rx="4" fill="#1e1b4b" stroke="#7c3aed" stroke-width="1"/>
+  <text x="210" y="423" text-anchor="middle" class="badge-text" fill="#a78bfa" font-size="10">CUDA Streams</text>
+  
+  <rect x="272" y="408" width="60" height="22" rx="4" fill="#172554" stroke="#3b82f6" stroke-width="1"/>
+  <text x="302" y="423" text-anchor="middle" class="badge-text" fill="#60a5fa" font-size="10">FP16</text>
+  
+  <rect x="344" y="408" width="110" height="22" rx="4" fill="#172554" stroke="#3b82f6" stroke-width="1"/>
+  <text x="399" y="423" text-anchor="middle" class="badge-text" fill="#60a5fa" font-size="10">torch.compile</text>
+  
+  <rect x="466" y="408" width="80" height="22" rx="4" fill="#172554" stroke="#3b82f6" stroke-width="1"/>
+  <text x="506" y="423" text-anchor="middle" class="badge-text" fill="#60a5fa" font-size="10">xformers</text>
+  
+  <rect x="558" y="408" width="130" height="22" rx="4" fill="#083344" stroke="#06b6d4" stroke-width="1"/>
+  <text x="623" y="423" text-anchor="middle" class="badge-text" fill="#22d3ee" font-size="10">Precomp Embeds</text>
+  
+  <rect x="700" y="408" width="100" height="22" rx="4" fill="#052e16" stroke="#22c55e" stroke-width="1"/>
+  <text x="750" y="423" text-anchor="middle" class="badge-text" fill="#4ade80" font-size="10">VAE Slicing</text>
+</svg>

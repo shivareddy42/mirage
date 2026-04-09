@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120">
+  <defs>
+    <linearGradient id="grad1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#667eea;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#764ba2;stop-opacity:1" />
+    </linearGradient>
+    <linearGradient id="grad2" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#f093fb;stop-opacity:0.8" />
+      <stop offset="100%" style="stop-color:#f5576c;stop-opacity:0.8" />
+    </linearGradient>
+  </defs>
+  <!-- Rounded square background -->
+  <rect x="4" y="4" width="112" height="112" rx="24" fill="url(#grad1)"/>
+  <!-- Film strip / play symbol mashup -->
+  <!-- Left film perforation column -->
+  <rect x="18" y="28" width="8" height="6" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+  <rect x="18" y="40" width="8" height="6" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+  <rect x="18" y="52" width="8" height="6" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+  <rect x="18" y="64" width="8" height="6" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+  <rect x="18" y="76" width="8" height="6" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+  <rect x="18" y="88" width="8" height="6" rx="1.5" fill="rgba(255,255,255,0.3)"/>
+  <!-- Center play triangle with AI sparkle -->
+  <polygon points="48,35 90,60 48,85" fill="white" opacity="0.95"/>
+  <!-- Small sparkle dots suggesting AI generation -->
+  <circle cx="95" cy="30" r="3" fill="url(#grad2)">
+    <animate attributeName="opacity" values="0.4;1;0.4" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="102" cy="42" r="2" fill="url(#grad2)">
+    <animate attributeName="opacity" values="1;0.4;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="88" cy="22" r="1.5" fill="url(#grad2)">
+    <animate attributeName="opacity" values="0.6;1;0.6" dur="1.5s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="100" cy="25" r="1" fill="white" opacity="0.7">
+    <animate attributeName="opacity" values="0.3;0.9;0.3" dur="1.8s" repeatCount="indefinite"/>
+  </circle>
+</svg>

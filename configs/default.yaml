@@ -1,0 +1,31 @@
+planner:
+  model: "gpt-4"
+  api_base: "https://api.openai.com/v1"
+  max_retries: 3
+  max_shots: 6
+
+diffusion:
+  model_id: "stabilityai/stable-diffusion-2-1"
+  batch_size: 4
+  num_inference_steps: 30
+  guidance_scale: 7.5
+  fp16: true
+  compile_unet: true
+  xformers: true
+
+interpolation:
+  model: "rife-v4.6"
+  target_fps: 24
+  recursive_passes: 3
+  temporal_smooth: true
+
+video:
+  codec: "libx264"
+  crf: 18
+  resolution: [512, 512]
+  audio_enabled: true
+
+api:
+  redis_url: "redis://localhost:6379"
+  max_workers: 2
+  max_concurrent_jobs: 4

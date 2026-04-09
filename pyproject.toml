@@ -1,0 +1,94 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "mirage"
+version = "0.1.0"
+description = "AI Video Generation Pipeline — Text to Video via LLM Scene Planning + Stable Diffusion + RIFE Interpolation"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Shiva Reddy Peddireddy", email = "shivareddy42@gmail.com" },
+]
+keywords = [
+    "video-generation",
+    "stable-diffusion",
+    "frame-interpolation",
+    "RIFE",
+    "generative-ai",
+    "text-to-video",
+    "CUDA",
+    "deep-learning",
+]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Multimedia :: Video",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "torch>=2.1.0",
+    "diffusers>=0.25.0",
+    "transformers>=4.36.0",
+    "accelerate>=0.25.0",
+    "safetensors>=0.4.0",
+    "Pillow>=10.0.0",
+    "numpy>=1.24.0",
+    "pydantic>=2.5.0",
+    "httpx>=0.25.0",
+    "PyYAML>=6.0",
+    "gradio>=4.10.0",
+    "redis>=5.0.0",
+    "rq>=1.16.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4.0",
+    "pytest-asyncio>=0.23.0",
+    "pytest-cov>=4.1.0",
+    "ruff>=0.1.0",
+    "mypy>=1.7.0",
+]
+xformers = [
+    "xformers>=0.0.23",
+]
+
+[project.scripts]
+mirage = "mirage.pipeline:main"
+mirage-ui = "mirage.api.app:launch"
+mirage-worker = "mirage.api.worker:start_worker"
+mirage-benchmark = "scripts.benchmark:main"
+
+[project.urls]
+Homepage = "https://github.com/shivareddy42/mirage"
+Repository = "https://github.com/shivareddy42/mirage"
+Documentation = "https://shivareddy42.github.io"
+
+[tool.ruff]
+line-length = 88
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "ANN", "B", "SIM"]
+ignore = ["ANN101", "ANN102", "ANN401"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = [
+    "slow: marks tests that require GPU or model downloads",
+    "integration: marks end-to-end integration tests",
+]
