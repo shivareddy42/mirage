@@ -1,265 +1,160 @@
-<h1 align="center">
-  <br>
-  <img src="docs/assets/mirage-logo.svg" alt="Mirage" width="120">
-  <br>
-  Mirage
-  <br>
-</h1>
+<a href="https://github.com/shivareddy42"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=220&section=header&text=Shiva%20Reddy%20Peddireddy&fontColor=e6edf3&fontSize=42&fontAlignY=35&desc=Software%20Engineer%20%7C%20Backend%20Systems%20%7C%20Cloud%20Infrastructure&descSize=16&descAlignY=55&descAlign=50&animation=fadeIn"/></a>
 
-<h4 align="center">AI Video Generation Pipeline — Text → Shots → Keyframes → Video</h4>
+<div align="center">
 
-<p align="center">
-  <a href="#performance"><img src="https://img.shields.io/badge/speedup-7.2x-brightgreen?style=flat-square" alt="Speedup"></a>
-  <a href="https://www.python.org/"><img src="https://img.shields.io/badge/python-3.10+-blue?style=flat-square&logo=python" alt="Python"></a>
-  <a href="https://pytorch.org/"><img src="https://img.shields.io/badge/PyTorch-2.1+-ee4c2c?style=flat-square&logo=pytorch" alt="PyTorch"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-blue?style=flat-square" alt="License"></a>
-</p>
+![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&multiline=true&repeat=true&width=900&height=70&lines=Shipping+production+systems+that+handle+real+scale;From+REST+APIs+to+distributed+pipelines+to+cloud+infra;If+it+breaks+at+2am+I+want+to+know+why+before+anyone+else)
 
-<p align="center">
-  <a href="#quickstart">Quickstart</a> •
-  <a href="#architecture">Architecture</a> •
-  <a href="#performance">Performance</a> •
-  <a href="#usage">Usage</a> •
-  <a href="docs/PRD.md">PRD</a>
-</p>
+<br/>
 
----
+<a href="https://www.linkedin.com/in/shivareddy42"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:shivareddy761005@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
+<a href="https://shivareddy42.github.io"><img src="https://img.shields.io/badge/Portfolio-1f6feb?style=for-the-badge&logo=safari&logoColor=white" alt="Portfolio"/></a>&nbsp;
+<img src="https://komarev.com/ghpvc/?username=shivareddy42&style=for-the-badge&color=161b22&label=PROFILE+VIEWS" alt="Profile Views"/>
 
-Mirage is an end-to-end video generation system that transforms natural language prompts into short, temporally coherent video clips. It chains an **LLM-based scene planner**, a **Stable Diffusion keyframe generator**, a **RIFE frame interpolation engine**, and an **FFmpeg video assembler** — all behind a Gradio interface with Redis-backed job queuing and WebSocket progress streaming.
+</div>
 
-<p align="center">
-  <img src="docs/assets/demo.svg" alt="Mirage Demo" width="780">
-</p>
+<br/>
 
-## Quickstart
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### Docker (recommended)
+## &nbsp;`$ whoami`
 
-```bash
-git clone https://github.com/shivareddy42/mirage.git
-cd mirage
-
-# Set your OpenAI API key (used for scene planning)
-export OPENAI_API_KEY=sk-...
-
-# Launch with GPU support
-docker compose up --build
+```js
+const shiva = {
+    education  : "MS Computer Science @ UCF | 4.0 GPA | May 2026",
+    current    : ["Software Developer @ BeOne Medicines", "Graduate TA @ UCF"],
+    previous   : "Software Engineer @ Baantics Solutions",
+    interests  : ["backend systems", "cloud infrastructure", "distributed computing", "developer tools"],
+};
 ```
 
-Open `http://localhost:7860` in your browser.
+> I build **backend systems and cloud infrastructure** that handle real production load, the kind where a 50ms regression means thousands of failed requests. I've designed REST APIs serving 2M+ requests/day, cut data pipeline latency by 54%, and shipped enterprise integrations across ServiceNow, SAP, and OneTrust. Currently building integration systems at BeOne Medicines while finishing my MS at UCF.
+>
+> I care about clean architecture, observability, and code that doesn't wake people up at night.
 
-### Local install
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-```bash
-# Requires Python 3.10+, CUDA 11.8+, FFmpeg
-pip install -e ".[dev]"
+## &nbsp;⚡ Tech Stack
 
-# Download model weights
-python scripts/download_models.py
+<div align="center">
 
-# Run the pipeline
-mirage "A samurai walks through a cherry blossom forest at sunset"
+**`Languages`**
 
-# Or launch the web UI
-mirage-ui
-```
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white)
 
-## Architecture
+**`Backend & APIs`**
 
-<p align="center">
-  <img src="docs/assets/architecture.svg" alt="Mirage Architecture" width="820">
-</p>
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white)
+![REST](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+![gRPC](https://img.shields.io/badge/gRPC-244C5A?style=flat-square&logo=google&logoColor=white)
+![Spring](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
 
-```
-mirage/
-├── mirage/
-│   ├── pipeline.py              # Main orchestrator — chains all stages
-│   ├── planner/
-│   │   ├── scene_planner.py     # LLM-based shot decomposition
-│   │   ├── prompts.py           # Cinematography-informed system prompts
-│   │   └── models.py            # Pydantic schemas (ShotPlan, Shot, etc.)
-│   ├── diffusion/
-│   │   ├── generator.py         # SD keyframe generation with batched CUDA
-│   │   ├── optimizer.py         # CUDA streams, FP16, torch.compile, xformers
-│   │   └── presets.py           # Style presets & negative prompts
-│   ├── interpolation/
-│   │   ├── interpolator.py      # RIFE v4.6 frame interpolation
-│   │   └── temporal.py          # Gaussian temporal smoothing
-│   ├── video/
-│   │   ├── assembler.py         # FFmpeg video encoding
-│   │   ├── transitions.py       # Cut/dissolve/fade rendering
-│   │   └── audio.py             # Audio cue mapping & mixing
-│   ├── api/
-│   │   ├── app.py               # Gradio web interface
-│   │   ├── worker.py            # Redis RQ job worker
-│   │   └── progress.py          # WebSocket progress streaming
-│   └── utils/
-│       ├── config.py            # YAML config loader
-│       ├── device.py            # GPU/CPU detection
-│       └── logging.py           # Structured logging
-├── configs/
-│   ├── default.yaml             # Production config
-│   └── fast.yaml                # Speed-optimized (lower quality)
-├── tests/                       # pytest suite
-├── scripts/
-│   ├── benchmark.py             # Performance benchmarking
-│   └── download_models.py       # Model weight downloader
-├── Dockerfile
-├── docker-compose.yml
-└── pyproject.toml
-```
+**`Cloud & Infrastructure`**
 
-### Pipeline Stages
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
+![Nginx](https://img.shields.io/badge/Nginx-009639?style=flat-square&logo=nginx&logoColor=white)
 
-**1. Scene Planner** — An LLM (GPT-4 or local model via vLLM) decomposes a text prompt into a structured `ShotPlan`: a sequence of shots with camera angles, transitions, audio cues, and Stable Diffusion-optimized visual descriptions. The system prompt encodes cinematography heuristics (rule of thirds, 180-degree rule, shot variety). Output is Pydantic-validated JSON with automatic retry on schema failures.
+**`Databases & Messaging`**
 
-**2. Keyframe Generator** — Stable Diffusion 2.1 generates 2-4 keyframes per shot. Key optimizations:
-  - **Batched CUDA streams** — overlaps compute and memory transfers across keyframe batches
-  - **FP16 execution** — halves memory bandwidth, enables larger batch sizes
-  - **`torch.compile`** on UNet — kernel fusion via `reduce-overhead` mode
-  - **Precomputed text embeddings** — encodes prompts once, reuses across keyframes per shot
-  - **xformers** memory-efficient attention — reduces peak VRAM usage
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+![Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 
-**3. Frame Interpolator** — RIFE v4.6 generates dense frame sequences between sparse keyframes. Uses recursive interpolation (3 passes = 8x frame density) with optical flow estimation. Post-processing applies a Gaussian temporal filter to eliminate residual flicker between interpolation segments.
+**`Frontend`**
 
-**4. Video Assembler** — FFmpeg encodes the frame sequence to H.264 (CRF 18) with shot transitions (cut, dissolve, fade-to-black, wipe) and audio mixing from per-shot ambient sound cues. Outputs MP4 with `faststart` flag for web streaming.
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
-## Performance
+**`ML & Data`**
 
-Benchmarked on NVIDIA A100 (80GB) generating a 10-second, 24fps, 512×512 clip:
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
+![scikit--learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
 
-| Stage | Naive Sequential | Mirage Optimized | Speedup |
-|-------|:----------------:|:----------------:|:-------:|
-| Scene Planning | ~5s | ~5s | 1.0x |
-| Keyframe Generation (8 frames) | ~240s | ~28s | **8.6x** |
-| Frame Interpolation (192 frames) | ~80s | ~12s | **6.7x** |
-| Video Assembly | ~20s | ~7s | **2.9x** |
-| **End-to-end** | **~340s** | **~47s** | **7.2x** |
+**`DevOps & Observability`**
 
-### What drives the speedup
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-| Optimization | Impact |
-|-------------|--------|
-| Batched CUDA streams | Overlaps compute across keyframe batches — eliminates pipeline bubbles |
-| FP16 execution | 2x memory bandwidth reduction → larger batches fit in VRAM |
-| `torch.compile` (UNet) | Kernel fusion + operator optimization via Triton |
-| Precomputed embeddings | Eliminates redundant CLIP encoder passes per shot |
-| xformers attention | O(n) memory vs O(n²) for self-attention |
-| Parallel FFmpeg | Begins encoding while interpolation continues on remaining shots |
+</div>
 
-## Usage
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-### CLI
+## &nbsp;📊 GitHub Analytics
 
-```bash
-# Basic generation
-mirage "A cyberpunk city at night with neon reflections in rain"
+<div align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shivareddy42&theme=github-dark-blue&hide_border=true&background=0d1117&stroke=161b22&ring=58a6ff&fire=58a6ff&currStreakLabel=58a6ff&sideLabels=c9d1d9&dates=484f58&timezone=America/New_York" alt="GitHub Streak"/>
+</div>
 
-# With options
-mirage "Hot air balloons over Cappadocia" \
-  --duration 15 \
-  --style cinematic \
-  --config configs/fast.yaml \
-  --verbose
-```
+<br/>
 
-### Python API
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=shivareddy42&theme=github-compact&hide_border=true&bg_color=0d1117&color=58a6ff&line=58a6ff&point=c9d1d9&area=true&area_color=1f6feb" alt="Contribution Graph"/>
+</div>
 
-```python
-from mirage.pipeline import MiragePipeline
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-pipeline = MiragePipeline.from_config("configs/default.yaml")
+## &nbsp;🏗️ Featured Work
 
-result = pipeline.generate(
-    prompt="Underwater coral reef with tropical fish",
-    target_duration_sec=10.0,
-    style_preset="cinematic",
-    progress_callback=lambda stage, pct: print(f"{stage}: {pct:.0%}"),
-)
+<div align="center">
 
-print(f"Video: {result.video_path} ({result.file_size_mb:.1f} MB)")
-```
+| Repository | Description |
+|:--|:--|
+| [🎬 **mirage**](https://github.com/shivareddy42/mirage) | End-to-end AI video generation pipeline: LLM scene planning → Stable Diffusion keyframes (batched CUDA, FP16, torch.compile) → RIFE interpolation → FFmpeg assembly. **7.2x speedup**. Gradio UI + Redis queue |
+| [🔗 **inference-server**](https://github.com/shivareddy42/inference-server) | Low-latency model serving with FastAPI, dynamic batching, multi-backend support, and K8s deployment |
+| [🔗 **distributed-ids**](https://github.com/shivareddy42/distributed-ids) | Distributed IoT Intrusion Detection with federated ML, MQTT messaging, and Streamlit dashboard |
+| [🔗 **ml-training-profiler**](https://github.com/shivareddy42/ml-training-profiler) | GPU training pipeline profiler with AMP, torch.compile, and automated optimization benchmarks |
+| [🔗 **dreamforge**](https://github.com/shivareddy42/dreamforge) | AI image generation app with Stable Diffusion and custom Gradio interface |
 
-### Async (Redis Queue)
+</div>
 
-```bash
-# Terminal 1: Start Redis
-redis-server
+<br/>
 
-# Terminal 2: Start worker(s)
-mirage-worker
+## &nbsp;🐍 Contribution Snake
 
-# Terminal 3: Launch UI
-mirage-ui
-```
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/shivareddy42/shivareddy42/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/shivareddy42/shivareddy42/output/github-snake.svg" />
+    <img alt="github-snake" src="https://raw.githubusercontent.com/shivareddy42/shivareddy42/output/github-snake-dark.svg" />
+  </picture>
+</div>
 
-### Style Presets
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
 
-| Preset | Description |
-|--------|-------------|
-| `cinematic` | 35mm film, shallow DOF, anamorphic flare, color graded |
-| `anime` | Studio Ghibli style, vivid colors, clean linework |
-| `photorealistic` | DSLR photo, 8K UHD, natural lighting |
-| `oil_painting` | Impasto brushstrokes, chiaroscuro lighting |
-| `cyberpunk` | Neon lights, holographic ads, Blade Runner aesthetic |
-| `watercolor` | Soft washes, visible paper texture, pastel palette |
+<div align="center">
 
-## Configuration
+<br/>
 
-All runtime parameters are configurable via YAML:
+<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote"/>
 
-```yaml
-# configs/default.yaml
-planner:
-  model: "gpt-4"                    # Any OpenAI-compatible model
-  api_base: "https://api.openai.com/v1"
-  max_shots: 6
+<br/>
 
-diffusion:
-  model_id: "stabilityai/stable-diffusion-2-1"
-  batch_size: 4                      # Keyframes per CUDA batch
-  num_inference_steps: 30
-  guidance_scale: 7.5
-  fp16: true
-  compile_unet: true
-  xformers: true
+*Currently open to **New Grad Software Engineering** opportunities, particularly in backend, infrastructure, and platform engineering.*
+*Let's build something that matters.*
 
-interpolation:
-  target_fps: 24
-  recursive_passes: 3                # 2^3 = 8x frame density
-  temporal_smooth: true
+<br/>
 
-video:
-  codec: "libx264"
-  crf: 18                            # Visually lossless
-  resolution: [512, 512]
-  audio_enabled: true
-```
+<a href="mailto:shivareddy761005@gmail.com"><img src="https://img.shields.io/badge/Let's_Talk-shivareddy761005@gmail.com-1f6feb?style=for-the-badge" alt="Email"/></a>
 
-## Testing
+</div>
 
-```bash
-pip install -e ".[dev]"
-pytest tests/ -v --cov=mirage
-
-# Skip GPU-dependent tests
-pytest tests/ -v -m "not slow"
-```
-
-## Requirements
-
-- Python 3.10+
-- CUDA 11.8+ (for GPU acceleration)
-- FFmpeg (for video encoding)
-- Redis (optional, for async queue mode)
-- 8GB+ VRAM recommended (A100/4090 for full speed)
-
-## License
-
-MIT — see [LICENSE](LICENSE) for details.
-
----
-
-<p align="center">
-  Built by <a href="https://shivareddy42.github.io">Shiva Reddy Peddireddy</a>
-</p>
+<a href="https://github.com/shivareddy42"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:161b22,100:1f6feb&height=120&section=footer"/></a>
